@@ -45,7 +45,7 @@
 | [OpenShip](../tools/utilities/openship.md) | 미확인 | 미확인 | 상류 README에서 명시적 정책을 확인하지 못함. 설치 전에 원본 설정·코드·네트워크 동작 재확인 필요 · [원본](https://github.com/oblien/openship) |
 | [ni](../tools/utilities/ni.md) | 미확인 | 미확인 | 상류 README에서 명시적 정책을 확인하지 못함. 설치 전에 원본 설정·코드·네트워크 동작 재확인 필요 · [원본](https://github.com/antfu-collective/ni) |
 | [Peon Ping](../tools/utilities/peon-ping.md) | 미확인 | 미확인 | 상류 README에서 명시적 정책을 확인하지 못함. 설치 전에 원본 설정·코드·네트워크 동작 재확인 필요 · [원본](https://github.com/PeonPing/peon-ping) |
-| [agent-top](../tools/utilities/agent-top.md) | 상류 설명상 기본 모니터링은 로컬 데이터만 사용하며 별도 LLM 호출 없음. 소스·트래픽 감사 미실시 | 하루 1회 업데이트 확인(기본값), `AGENT_TOP_NO_UPDATE_CHECK=1`로 중단 | `trace --endpoint <url>` 실행 시 지정 서버에 OTLP 전송. `sync`는 로컬 SQLite 저장 · [원본](https://github.com/kannandreams/agent-top) |
+| [abtop](../tools/utilities/abtop.md) | 로컬 데이터 수집; 요약 시 `claude --print` API 호출 및 토큰 소비 가능. 별도 텔레메트리 미확인 | 자동 업데이트·버전 확인 및 해제 설정 미확인 | JSON에 대화·경로 등 민감 정보 포함 가능. 라이브러리 `tick_no_summaries()`는 추가 모델 호출 없음; 일반 TUI 해제 방법 미확인 · [원본](https://github.com/graykode/abtop) |
 | [Stats](../tools/utilities/stats.md) | 없음 명시 | 버전 확인 | 텔레메트리·분석 없음. 업데이트 확인과 공인 IP 조회를 위한 외부 API 사용 · [원본](https://github.com/exelban/stats#external-api) |
 | [Vorssaint Utils](../tools/utilities/vorssaint-utils.md) | 없음 명시 | 버전 확인 | 분석·추적 없음. 업데이트 확인, 속도 테스트, Homebrew, 선택적 온라인 기능은 네트워크 사용 · [원본](https://github.com/vorssaint/vorssaint-utils/blob/main/docs/PRIVACY.md) |
 | [Yazi](../tools/utilities/yazi.md) | 미확인 | 미확인 | 상류 README에서 명시적 정책을 확인하지 못함. 설치 전에 원본 설정·코드·네트워크 동작 재확인 필요 · [원본](https://github.com/sxyazi/yazi) |

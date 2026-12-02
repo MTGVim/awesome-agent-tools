@@ -42,7 +42,7 @@ For tool additions, removal, or guide maintenance, an agent should first read [A
 
 ## My Daily Setup
 
-Tools reported as actively used (as of 2026-11-26). This is separate from recommendations and may vary by environment.
+Tools reported as actively used (as of 2026-12-02). This is separate from recommendations and may vary by environment.
 
 | Tool | Purpose |
 |---|---|
@@ -63,7 +63,7 @@ Tools reported as actively used (as of 2026-11-26). This is separate from recomm
 | [Prompt Rail](https://github.com/oikon48/prompt-rail) | Prompt history navigation |
 | [ni](https://github.com/antfu-collective/ni) | Unified package manager commands |
 | [Peon Ping](https://github.com/PeonPing/peon-ping) | Task notifications |
-| [agent-top](https://github.com/kannandreams/agent-top) | Local coding-agent session, cost and MCP monitoring |
+| [abtop](https://github.com/graykode/abtop) | Monitor coding-agent sessions and terminate selected sessions or orphan ports
 | [Yazi](https://github.com/sxyazi/yazi) | Terminal file manager |
 | [Mole](https://github.com/tw93/Mole) | macOS maintenance and developer cache cleanup |
 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | Skills for building and reviewing UI, typography, color, accessibility, layout and product copy |
@@ -72,7 +72,7 @@ Tools reported as actively used (as of 2026-11-26). This is separate from recomm
 
 - **[Prismantis](tools/visual/prismantis.md):** Active with `diagramHints: false`. ~630 tokens per prompt and ~1% weekly cost are personal estimates.
 
-- **[agent-top](tools/utilities/agent-top.md):** Reads local session transcripts without an extra LLM call. Daily update checks can be disabled with `AGENT_TOP_NO_UPDATE_CHECK=1`.
+- **[abtop](tools/utilities/abtop.md):** `x` terminates the selected session; `X` terminates orphan ports. Session summaries may consume Claude quota.
 
 
 These are adjustments and caveats from this particular environment. For installation, updates and removal, see the tool guides in the catalog below.
@@ -168,7 +168,7 @@ Projects maintained by the curator are listed separately from third-party recomm
 | [OpenShip](https://github.com/oblien/openship) | Self-hosted CI/CD platform for build, deploy, routing and TLS<br>[Guide](tools/utilities/openship.md) · [Demo](https://github.com/oblien/openship/blob/main/docs/screenshots/screen.png) | `Standalone app` | ![Stars](https://img.shields.io/github/stars/oblien/openship?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/oblien/openship?style=flat-square&label=%20) |
 | [ni](https://github.com/antfu-collective/ni) 🧑‍💻 | Runs the appropriate npm, pnpm, yarn or bun commands<br>[Guide](tools/utilities/ni.md) | `Standalone CLI` | ![Stars](https://img.shields.io/github/stars/antfu-collective/ni?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/antfu-collective/ni?style=flat-square&label=%20) |
 | [Peon Ping](https://github.com/PeonPing/peon-ping) 🧑‍💻 | Game voice and overlay alerts for agent completion and approvals<br>[Guide](tools/utilities/peon-ping.md) · [Demo](https://github.com/PeonPing/peon-ping/blob/main/docs/peon-hero.gif) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) | ![Stars](https://img.shields.io/github/stars/PeonPing/peon-ping?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/PeonPing/peon-ping?style=flat-square&label=%20) |
-| [agent-top](https://github.com/kannandreams/agent-top) 🧑‍💻 | Monitor local coding-agent sessions, token costs, MCP servers and processes<br>[Guide](tools/utilities/agent-top.md) | `Standalone CLI` | ![Stars](https://img.shields.io/github/stars/kannandreams/agent-top?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/kannandreams/agent-top?style=flat-square&label=%20) |
+| [abtop](https://github.com/graykode/abtop) 🧑‍💻 | Monitor coding-agent sessions and terminate selected sessions or orphan ports<br>[Guide](tools/utilities/abtop.md) | `Standalone CLI` | ![Stars](https://img.shields.io/github/stars/graykode/abtop?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/graykode/abtop?style=flat-square&label=%20) |
 | [Stats](https://github.com/exelban/stats) 🧑‍💻 | macOS menu-bar CPU, GPU, memory and network monitor<br>[Guide](tools/utilities/stats.md) · [Demo](https://github.com/exelban/stats) | `Standalone app` | ![Stars](https://img.shields.io/github/stars/exelban/stats?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/exelban/stats?style=flat-square&label=%20) |
 | [Vorssaint Utils](https://github.com/vorssaint/vorssaint-utils) 🧑‍💻 | macOS menu bar toolkit for windows, sound, clipboard and monitoring<br>[Guide](tools/utilities/vorssaint-utils.md) · [Demo](https://github.com/vorssaint/vorssaint-utils/blob/main/docs/assets/readme/window-switcher.gif) | `Standalone app` | ![Stars](https://img.shields.io/github/stars/vorssaint/vorssaint-utils?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/vorssaint/vorssaint-utils?style=flat-square&label=%20) |
 | [Yazi](https://github.com/sxyazi/yazi) 🧑‍💻 | Asynchronous Rust terminal file manager with previews and plugins<br>[Guide](tools/utilities/yazi.md) · [Demo](https://github.com/sxyazi/yazi) | `Standalone CLI` | ![Stars](https://img.shields.io/github/stars/sxyazi/yazi?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/sxyazi/yazi?style=flat-square&label=%20) |

@@ -1,6 +1,22 @@
 # agent-top
 
-<!-- catalog: {"name": "agent-top", "upstream": "https://github.com/kannandreams/agent-top", "types": ["tool"], "agents": [], "category": "utilities", "verification": "metadata", "install_mode": "cli", "last_reviewed": "2026-11-24"} -->
+- **Status:** Archived
+- **Type:** tool
+- **Reason:** `superseded`
+- **Archived on:** 2026-12-02
+- **Upstream:** https://github.com/kannandreams/agent-top
+
+## Why archived
+
+큐레이터는 에이전트 세션 직접 종료 기능을 필요로 하므로 abtop으로 교체합니다. agent-top의 상류 README는 프로세스에 시그널을 보내지 않는다고 명시합니다. 이는 모니터링 기능 자체에 대한 부정적 평가가 아닙니다.
+
+## Restore or reconsider
+
+직접 종료 기능이 추가되거나 읽기 전용 모니터링이 필요한 경우 재평가합니다.
+
+## Historical guide (2026-11-24; not current installation guidance)
+
+# agent-top
 
 > 코딩 에이전트 세션·프로세스·MCP 서버·토큰 비용을 함께 보는 로컬 터미널 대시보드
 
