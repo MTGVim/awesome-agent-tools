@@ -6,7 +6,7 @@ AI 코딩 에이전트에 활용할 만한 **Skills·Plugins·Mods·MCP 서버·
 
 > 이 목록은 큐레이터가 선별한 도구를 소개합니다. 포함 여부는 호환성이나 안전성 보증이 아닙니다.
 
-**개인정보·네트워크 점검:** 활성 도구 42개의 텔레메트리·업데이트 확인·해제 방법은 [Privacy, Telemetry & Updates](docs/privacy-and-updates.md)에 정리했습니다. 정책이 확인되지 않은 항목은 `미확인`으로 구분합니다.
+**개인정보·네트워크 점검:** 활성 도구 44개의 텔레메트리·업데이트 확인·해제 방법은 [Privacy, Telemetry & Updates](docs/privacy-and-updates.md)에 정리했습니다. 정책이 확인되지 않은 항목은 `미확인`으로 구분합니다.
 
 **🧑‍💻 = My Daily Setup에서 현재 사용하는 도구입니다.** 일반 카탈로그에서만 표시하며, 추천 등급이나 호환성 보증을 의미하지 않습니다.
 
@@ -38,12 +38,14 @@ AI 코딩 에이전트에 활용할 만한 **Skills·Plugins·Mods·MCP 서버·
 
 ## My Daily Setup
 
-실제로 사용 중인 조합(2026-12-02 기준)입니다. 추천 등급과는 별개이며, 사용 환경에 따라 달라집니다.
+실제로 사용 중인 조합(2026-12-04 기준)입니다. 추천 등급과는 별개이며, 사용 환경에 따라 달라집니다.
 
 | 도구 | 용도 |
 |---|---|
 | [TigerKit](https://github.com/MTGVim/tiger-kit) | 개발·리뷰·검증을 위한 Claude Code·Codex·Hermes 통합 스킬 |
 | [Orca](https://github.com/stablyai/orca) | 에이전트 병렬 개발 환경 |
+| [Open Artifact](https://github.com/JimLiu/open-artifact) | 편집하고 댓글을 달 수 있는 슬라이드·디자인·문서 만들기 |
+| [Open Artifact for Orca](https://github.com/JimLiu/open-artifact-orca) | Orca 브라우저에서 결과물을 열고 댓글을 에이전트에 전달 |
 | [Subagent Tuner](https://github.com/Kruhlikau/subagent-tuner) | 서브에이전트 모델·effort 조정 |
 | [Agent Usage Guard](https://github.com/rbartoli/agent-usage-guard) | 에이전트 폭주 방지·큰 컨텍스트에서 Compact 제안 |
 | [Codegraph](https://github.com/colbymchenry/codegraph) | 코드 그래프 탐색 |
@@ -147,6 +149,8 @@ AI 코딩 에이전트에 활용할 만한 **Skills·Plugins·Mods·MCP 서버·
 | [Archify](https://github.com/tt-a1i/archify) | 설명·계획·코드 구조를 탐색 가능한 인터랙티브 HTML로 제작<br>[가이드](tools/visual/archify.md) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Hermes](https://img.shields.io/badge/Hermes-9A641C?style=flat-square) [![Skills CLI](https://img.shields.io/badge/Skills_CLI-multi--agent-5965A8?style=flat-square)](https://github.com/vercel-labs/skills) | ![Stars](https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/tt-a1i/archify?style=flat-square&label=%20) |
 | [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | HTML 발표자료 제작·시각적 테마 선택·PPT 변환 스킬<br>[가이드](tools/visual/frontend-slides.md) · [시연](https://www.youtube.com/watch?v=372Iksaz8b0) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) | ![Stars](https://img.shields.io/github/stars/zarazhangrui/frontend-slides?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/zarazhangrui/frontend-slides?style=flat-square&label=%20) |
 | [Prismantis](https://github.com/NahumLitvin/prismantis) 🧑‍💻 | Claude Code 터미널의 표·코드·Mermaid·차트·LaTeX 렌더링<br>[가이드](tools/visual/prismantis.md) · [시연](https://github.com/NahumLitvin/prismantis/blob/main/docs/tour.gif) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) | ![Stars](https://img.shields.io/github/stars/NahumLitvin/prismantis?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/NahumLitvin/prismantis?style=flat-square&label=%20) |
+| [Open Artifact](https://github.com/JimLiu/open-artifact) 🧑‍💻 | 에이전트가 만든 슬라이드·디자인·화이트보드·문서를 로컬에서 편집하고 내보냅니다.<br>[가이드](tools/visual/open-artifact.md) · [시연](https://github.com/JimLiu/open-artifact#readme) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Hermes](https://img.shields.io/badge/Hermes-9A641C?style=flat-square) [![Skills CLI](https://img.shields.io/badge/Skills_CLI-multi--agent-5965A8?style=flat-square)](https://github.com/vercel-labs/skills) | ![Stars](https://img.shields.io/github/stars/JimLiu/open-artifact?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/JimLiu/open-artifact?style=flat-square&label=%20) |
+| [Open Artifact for Orca](https://github.com/JimLiu/open-artifact-orca) 🧑‍💻 | Orca 사이드바에서 워크스페이스 결과물을 열고 댓글을 제작 에이전트에 전달합니다.<br>[가이드](tools/visual/open-artifact-orca.md) | — | ![Stars](https://img.shields.io/github/stars/JimLiu/open-artifact-orca?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/JimLiu/open-artifact-orca?style=flat-square&label=%20) |
 
 ## 디자인
 
