@@ -6,7 +6,7 @@ A curated collection of **AI coding-agent skills, plugins, mods, MCP servers, an
 
 > English edition. [한국어 기본 카탈로그](README.md). This is a curated list, not a compatibility or security guarantee.
 
-**Privacy & network audit:** See [Privacy, Telemetry & Updates](docs/privacy-and-updates.md) for telemetry, update checks and opt-outs across all 42 active entries. Unknowns remain explicitly marked.
+**Privacy & network audit:** See [Privacy, Telemetry & Updates](docs/privacy-and-updates.md) for telemetry, update checks and opt-outs across all 44 active entries. Unknowns remain explicitly marked.
 
 **🧑‍💻 = A tool currently in My Daily Setup.** Shown only in the general catalog; it is not a quality rating or compatibility guarantee.
 
@@ -42,12 +42,14 @@ For tool additions, removal, or guide maintenance, an agent should first read [A
 
 ## My Daily Setup
 
-Tools reported as actively used (as of 2026-12-02). This is separate from recommendations and may vary by environment.
+Tools reported as actively used (as of 2026-12-04). This is separate from recommendations and may vary by environment.
 
 | Tool | Purpose |
 |---|---|
 | [TigerKit](https://github.com/MTGVim/tiger-kit) | Development, review and verification skills across Claude Code, Codex and Hermes |
 | [Orca](https://github.com/stablyai/orca) | Parallel agent workspace |
+| [Open Artifact](https://github.com/JimLiu/open-artifact) | Build editable slides, designs and documents with comments |
+| [Open Artifact for Orca](https://github.com/JimLiu/open-artifact-orca) | Open artifacts in Orca and send comments to their agents |
 | [Subagent Tuner](https://github.com/Kruhlikau/subagent-tuner) | Subagent model and effort tuning |
 | [Agent Usage Guard](https://github.com/rbartoli/agent-usage-guard) | Agent usage guardrails with a compact-before-send option |
 | [Codegraph](https://github.com/colbymchenry/codegraph) | Code graph exploration |
@@ -152,6 +154,8 @@ Projects maintained by the curator are listed separately from third-party recomm
 | [Archify](https://github.com/tt-a1i/archify) | Creates explorable interactive HTML for explanations, plans and code<br>[Guide](tools/visual/archify.md) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Hermes](https://img.shields.io/badge/Hermes-9A641C?style=flat-square) [![Skills CLI](https://img.shields.io/badge/Skills_CLI-multi--agent-5965A8?style=flat-square)](https://github.com/vercel-labs/skills) | ![Stars](https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/tt-a1i/archify?style=flat-square&label=%20) |
 | [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | Skill for HTML presentations, visual style selection and PPT conversion<br>[Guide](tools/visual/frontend-slides.md) · [Demo](https://www.youtube.com/watch?v=372Iksaz8b0) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) | ![Stars](https://img.shields.io/github/stars/zarazhangrui/frontend-slides?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/zarazhangrui/frontend-slides?style=flat-square&label=%20) |
 | [Prismantis](https://github.com/NahumLitvin/prismantis) 🧑‍💻 | Renders tables, code, Mermaid, charts and LaTeX in Claude Code<br>[Guide](tools/visual/prismantis.md) · [Demo](https://github.com/NahumLitvin/prismantis/blob/main/docs/tour.gif) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) | ![Stars](https://img.shields.io/github/stars/NahumLitvin/prismantis?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/NahumLitvin/prismantis?style=flat-square&label=%20) |
+| [Open Artifact](https://github.com/JimLiu/open-artifact) 🧑‍💻 | Edit and export agent-generated slides, designs, whiteboards and documents locally.<br>[Guide](tools/visual/open-artifact.md) · [Demo](https://github.com/JimLiu/open-artifact#readme) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Hermes](https://img.shields.io/badge/Hermes-9A641C?style=flat-square) [![Skills CLI](https://img.shields.io/badge/Skills_CLI-multi--agent-5965A8?style=flat-square)](https://github.com/vercel-labs/skills) | ![Stars](https://img.shields.io/github/stars/JimLiu/open-artifact?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/JimLiu/open-artifact?style=flat-square&label=%20) |
+| [Open Artifact for Orca](https://github.com/JimLiu/open-artifact-orca) 🧑‍💻 | Open workspace artifacts from the Orca sidebar and send comments back to the agents that made them.<br>[Guide](tools/visual/open-artifact-orca.md) | — | ![Stars](https://img.shields.io/github/stars/JimLiu/open-artifact-orca?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/JimLiu/open-artifact-orca?style=flat-square&label=%20) |
 
 ## Design
 
