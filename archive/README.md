@@ -4,6 +4,7 @@ Archived = not currently recommended by this curator, **not** a claim that the u
 
 | Tool | Reason | Details |
 |---|---|---|
+| [Orca](https://github.com/stablyai/orca) | `superseded` | [Why](./orca.md) |
 | [Engram](https://github.com/Gentleman-Programming/engram) | `low-value` | [Why](./engram.md) |
 | [agent-top](https://github.com/kannandreams/agent-top) | `superseded` | [Why](./agent-top.md) |
 | [Context Mode](https://github.com/mksglu/context-mode) | `low-value` | [Why](./context-mode.md) |

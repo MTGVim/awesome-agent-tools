@@ -38,14 +38,13 @@ AI 코딩 에이전트에 활용할 만한 **Skills·Plugins·Mods·MCP 서버·
 
 ## My Daily Setup
 
-실제로 사용 중인 조합(2026-12-04 기준)입니다. 추천 등급과는 별개이며, 사용 환경에 따라 달라집니다.
+실제로 사용 중인 조합입니다. 목록은 2026-12-08에 갱신했습니다. 추천 등급과는 별개이며, 사용 환경에 따라 달라집니다.
 
 | 도구 | 용도 |
 |---|---|
 | [TigerKit](https://github.com/MTGVim/tiger-kit) | 개발·리뷰·검증을 위한 Claude Code·Codex·Hermes 통합 스킬 |
-| [Orca](https://github.com/stablyai/orca) | 에이전트 병렬 개발 환경 |
+| [T3 Code](https://github.com/pingdotgg/t3code) | 원격 코딩 에이전트를 실행하고 폰으로 웹을 테스트합니다. 앱에서 MP4를 재생하고 전용 입력창에 시크릿을 입력합니다. |
 | [Open Artifact](https://github.com/JimLiu/open-artifact) | 편집하고 댓글을 달 수 있는 슬라이드·디자인·문서 만들기 |
-| [Open Artifact for Orca](https://github.com/JimLiu/open-artifact-orca) | Orca 브라우저에서 결과물을 열고 댓글을 에이전트에 전달 |
 | [Subagent Tuner](https://github.com/Kruhlikau/subagent-tuner) | 서브에이전트 모델·effort 조정 |
 | [Agent Usage Guard](https://github.com/rbartoli/agent-usage-guard) | 에이전트 폭주 방지·큰 컨텍스트에서 Compact 제안 |
 | [Codegraph](https://github.com/colbymchenry/codegraph) | 코드 그래프 탐색 |
@@ -78,7 +77,6 @@ AI 코딩 에이전트에 활용할 만한 **Skills·Plugins·Mods·MCP 서버·
 - **[Paste Preview](tools/ui/claude-code-paste-preview.md):** Image View와 같은 이미지 미리보기 영역을 사용하므로 하나만 활성화합니다.
 - **[Claude HUD](tools/ui/claude-hud.md):** `statusLine` 설정은 HUD의 정상 기능입니다. 다른 플러그인이 기존 설정을 덮어쓰는지만 확인합니다.
 - **[Claude Code · Cache Tax · Agent Usage Guard](tools/context/cache-tax.md):** `idleCompaction: false`로 유휴 압축만 끄고 일반 autocompact는 유지합니다. Cache Tax는 `keepwarm: always`, `guard: warn`(비용 경고만 표시)으로, Agent Usage Guard는 `AGENT_GUARD_DORMANT_SECONDS=21600`(6시간)으로 설정했습니다. Cache Tax 변경은 새 세션의 `/cache-tax`에서 `guard warn only` 표시 확인이 남았습니다. 캐시 유지에도 토큰 비용이 듭니다.
-- **[Orca · Paste Preview · Prismantis](tools/workflows/orca.md):** 편집 이미지 전송이나 Mermaid pie 출력 뒤 inline image의 base64가 보이면 `Ctrl+L`로 다시 그립니다. 반복 시 조건부 지연 redraw shim을 임시로 고려합니다.
 - **[Subagent Monitor](tools/ui/subagent-monitor.md):** Flightdeck을 대신 사용하며 첫 서브에이전트 실행 시 패널이 자동으로 열립니다. `/subagents`로 다시 열 수 있습니다.
 - **[Claude Code Filetree](tools/ui/claude-code-filetree.md):** 활성화 시 화면 전반의 클릭 좌표가 왼쪽으로 어긋나 개인 환경에서 사용을 중단하고 플러그인·마켓플레이스·캐시를 제거했습니다.
 
@@ -94,7 +92,7 @@ AI 코딩 에이전트에 활용할 만한 **Skills·Plugins·Mods·MCP 서버·
 
 | 도구 | 설명 · 가이드 | 지원 에이전트 | GitHub 활동 |
 |---|---|---|---|
-| [Orca](https://github.com/stablyai/orca) 🧑‍💻 | Claude Code·Codex·Hermes를 워크트리별로 병렬 실행·편집·리뷰하는 통합 개발 환경<br>[가이드](tools/workflows/orca.md) · [시연](https://github.com/stablyai/orca/blob/main/docs/assets/readme-hero.jpg) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Hermes](https://img.shields.io/badge/Hermes-9A641C?style=flat-square) | ![Stars](https://img.shields.io/github/stars/stablyai/orca?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/stablyai/orca?style=flat-square&label=%20) |
+| [T3 Code](https://github.com/pingdotgg/t3code) 🧑‍💻 | 내 머신에서 Codex·Claude Code를 실행하고 데스크톱·웹·모바일에서 작업 스레드를 제어합니다.<br>[가이드](tools/workflows/t3-code.md) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) | ![Stars](https://img.shields.io/github/stars/pingdotgg/t3code?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/pingdotgg/t3code?style=flat-square&label=%20) |
 | [Skill Creator](https://github.com/openai/skills) | Codex 스킬 제작·개선 도구. 기존 openai/skills 저장소는 폐기 안내 중<br>[가이드](tools/workflows/skill-creator.md) | ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) | ![Stars](https://img.shields.io/github/stars/openai/skills?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/openai/skills?style=flat-square&label=%20) |
 | [Subagent Tuner](https://github.com/Kruhlikau/subagent-tuner) 🧑‍💻 | Claude Code 서브에이전트마다 모델·추론 수준 자동 선택<br>[가이드](tools/workflows/subagent-tuner.md) · [시연](https://github.com/Kruhlikau/subagent-tuner/blob/main/docs/media/demo.gif) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) | ![Stars](https://img.shields.io/github/stars/Kruhlikau/subagent-tuner?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/Kruhlikau/subagent-tuner?style=flat-square&label=%20) |
 | [Autoharness](https://github.com/tigerless-labs/autoharness) | Claude Code 세션 기록에서 반복 교훈을 스킬로 학습하고 실제 사용 빈도로 유지·통합·보관<br>[가이드](tools/workflows/autoharness.md) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) | ![Stars](https://img.shields.io/github/stars/tigerless-labs/autoharness?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/tigerless-labs/autoharness?style=flat-square&label=%20) |
@@ -150,7 +148,7 @@ AI 코딩 에이전트에 활용할 만한 **Skills·Plugins·Mods·MCP 서버·
 | [Frontend Slides](https://github.com/zarazhangrui/frontend-slides) | HTML 발표자료 제작·시각적 테마 선택·PPT 변환 스킬<br>[가이드](tools/visual/frontend-slides.md) · [시연](https://www.youtube.com/watch?v=372Iksaz8b0) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) | ![Stars](https://img.shields.io/github/stars/zarazhangrui/frontend-slides?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/zarazhangrui/frontend-slides?style=flat-square&label=%20) |
 | [Prismantis](https://github.com/NahumLitvin/prismantis) 🧑‍💻 | Claude Code 터미널의 표·코드·Mermaid·차트·LaTeX 렌더링<br>[가이드](tools/visual/prismantis.md) · [시연](https://github.com/NahumLitvin/prismantis/blob/main/docs/tour.gif) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) | ![Stars](https://img.shields.io/github/stars/NahumLitvin/prismantis?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/NahumLitvin/prismantis?style=flat-square&label=%20) |
 | [Open Artifact](https://github.com/JimLiu/open-artifact) 🧑‍💻 | 에이전트가 만든 슬라이드·디자인·화이트보드·문서를 로컬에서 편집하고 내보냅니다.<br>[가이드](tools/visual/open-artifact.md) · [시연](https://github.com/JimLiu/open-artifact#readme) | ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Hermes](https://img.shields.io/badge/Hermes-9A641C?style=flat-square) [![Skills CLI](https://img.shields.io/badge/Skills_CLI-multi--agent-5965A8?style=flat-square)](https://github.com/vercel-labs/skills) | ![Stars](https://img.shields.io/github/stars/JimLiu/open-artifact?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/JimLiu/open-artifact?style=flat-square&label=%20) |
-| [Open Artifact for Orca](https://github.com/JimLiu/open-artifact-orca) 🧑‍💻 | Orca 사이드바에서 워크스페이스 결과물을 열고 댓글을 제작 에이전트에 전달합니다.<br>[가이드](tools/visual/open-artifact-orca.md) | — | ![Stars](https://img.shields.io/github/stars/JimLiu/open-artifact-orca?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/JimLiu/open-artifact-orca?style=flat-square&label=%20) |
+| [Open Artifact for Orca](https://github.com/JimLiu/open-artifact-orca) | Orca 사이드바에서 워크스페이스 결과물을 열고 댓글을 제작 에이전트에 전달합니다.<br>[가이드](tools/visual/open-artifact-orca.md) | — | ![Stars](https://img.shields.io/github/stars/JimLiu/open-artifact-orca?style=flat-square&label=%20)<br>![Last commit](https://img.shields.io/github/last-commit/JimLiu/open-artifact-orca?style=flat-square&label=%20) |
 
 ## 디자인
 

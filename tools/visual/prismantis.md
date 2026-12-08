@@ -59,7 +59,7 @@ Codex와 Claude Code의 기능은 완전히 동일하지 않습니다. 다른 �
 
 ### Orca 터미널에서 Mermaid pie 표시 문제 (2026-11-06)
 
-Mermaid pie 차트를 출력할 때 inline image의 base64 문자열이 그대로 표시되는 사례가 있었습니다. Ctrl+L로 화면을 다시 그리면 정상화됩니다. 반복된다면 pie가 포함된 답변이 끝난 뒤 약 1초 지연하여 화면을 다시 그리는 임시 shim을 고려할 수 있습니다. 터미널 핸들 확인과 다른 mod의 훅 실행 보장, 제거 조건은 [Orca 가이드](../workflows/orca.md)를 참고합니다.
+Mermaid pie 차트를 출력할 때 inline image의 base64 문자열이 그대로 표시되는 사례가 있었습니다. Ctrl+L로 화면을 다시 그리면 정상화됩니다. 반복된다면 pie가 포함된 답변이 끝난 뒤 약 1초 지연하여 화면을 다시 그리는 임시 shim을 고려할 수 있습니다. 터미널 핸들 확인과 다른 mod의 훅 실행 보장, 제거 조건은 [Orca 가이드](../../archive/orca.md)를 참고합니다.
 
 ## References
 
