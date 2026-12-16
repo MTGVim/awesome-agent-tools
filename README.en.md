@@ -186,6 +186,8 @@ Interesting projects noted for later exploration, **not yet promoted to the main
 
 **[auto-improve](https://github.com/denisraison/claude-plugins/tree/main/plugins/auto-improve)**: A Claude Code plugin using background Haiku reviews to update memory and skills every five user turns by default, or on correction and save-request signals. A four-turn minimum and trivial-follow-up exclusions also apply; installation and runtime behavior are unverified.
 
+**[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)**: A 15-language medical and nutrition reference directory ([CC BY 4.0](https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE)), 5 `SKILL.md` agent skills, 16 browser-private clinical calculators, and a zero-auth Streamable HTTP Remote MCP server (`https://healthvietnam.com/mcp`). Installation and runtime behavior are unverified; informational, non-diagnostic only.
+
 **[agent-qa](https://github.com/vostride/agent-qa)**: A QA tool for natural-language web, Android and iOS tests with recorded evidence and persistent memory. [FSL-1.1-ALv2](https://github.com/vostride/agent-qa/blob/main/LICENSE.md) restricts competing commercial offerings; disable [usage analytics](https://vostride.com/docs/agent-qa/safety) with `analytics.privacy: true`. Installation and runtime behavior are unverified.
 
 **[Kilobat CLI](https://github.com/seifip/kilobat-cli)**: macOS network diagnostics CLI with JSON output and a local stdio MCP server. The CLI is GPL-3.0-only; the separate desktop app is proprietary.
