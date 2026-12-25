@@ -48,6 +48,7 @@
 | [ni](../tools/utilities/ni.md) | 미확인 | 미확인 | 상류 README에서 명시적 정책을 확인하지 못함. 설치 전에 원본 설정·코드·네트워크 동작 재확인 필요 · [원본](https://github.com/antfu-collective/ni) |
 | [Peon Ping](../tools/utilities/peon-ping.md) | 미확인 | 미확인 | 상류 README에서 명시적 정책을 확인하지 못함. 설치 전에 원본 설정·코드·네트워크 동작 재확인 필요 · [원본](https://github.com/PeonPing/peon-ping) |
 | [abtop](../tools/utilities/abtop.md) | 로컬 데이터 수집; 요약 시 `claude --print` API 호출 및 토큰 소비 가능. 별도 텔레메트리 미확인 | 자동 업데이트·버전 확인 및 해제 설정 미확인 | JSON에 대화·경로 등 민감 정보 포함 가능. 라이브러리 `tick_no_summaries()`는 추가 모델 호출 없음; 일반 TUI 해제 방법 미확인 · [원본](https://github.com/graykode/abtop) |
+| [MartLLM](../tools/visual/martllm.md) | 자체 통계 클라이언트 미확인; 도구 호출·API 호출 시 키가 붙은 요청이 게이트웨이와 모델 판매자로 전달 | 원격 서버라 로컬 자동 갱신 없음; 버전 확인·opt-out 설정 미확인 | 호출하지 않으면 전송 없음. 마켓플레이스라 수신 판매자는 모델·오퍼에 따름. 실패 호출은 과금 없다고 상류가 밝힘 · [MCP 문서](https://martllm.com/docs/mcp) · [가격](https://martllm.com/llm-api-pricing) |
 | [Stats](../tools/utilities/stats.md) | 없음 명시 | 버전 확인 | 텔레메트리·분석 없음. 업데이트 확인과 공인 IP 조회를 위한 외부 API 사용 · [원본](https://github.com/exelban/stats#external-api) |
 | [Vorssaint Utils](../tools/utilities/vorssaint-utils.md) | 없음 명시 | 버전 확인 | 분석·추적 없음. 업데이트 확인, 속도 테스트, Homebrew, 선택적 온라인 기능은 네트워크 사용 · [원본](https://github.com/vorssaint/vorssaint-utils/blob/main/docs/PRIVACY.md) |
 | [Yazi](../tools/utilities/yazi.md) | 미확인 | 미확인 | 상류 README에서 명시적 정책을 확인하지 못함. 설치 전에 원본 설정·코드·네트워크 동작 재확인 필요 · [원본](https://github.com/sxyazi/yazi) |
