@@ -216,6 +216,8 @@ AI 코딩 에이전트에 활용할 만한 **Skills·Plugins·Mods·MCP 서버·
 
 **[Kami](https://github.com/tw93/Kami)**: AI 에이전트가 이력서·보고서·슬라이드 등을 PDF·PNG·편집 가능한 PowerPoint로 제작하도록 레이아웃 규칙과 템플릿을 제공하는 스킬입니다.
 
+**[Altworthy MCP](https://github.com/robertkeus/altworthy-mcp)**. Gmail 같은 서비스를 떠나려는 사용자가 대안을 찾고, 각 서비스의 소유 회사와 요금, 라이선스를 날짜가 표시된 출처에서 확인할 수 있는 원격 MCP 서버입니다. 계정 없이 무료로 검색할 수 있습니다.
+
 ## Archived · 추천 제외
 
 [추천 제외 도구와 사유 보기](archive/README.md). 제외는 개인적인 큐레이션 판단이며 원본 프로젝트가 중단되었다는 뜻은 아닙니다.

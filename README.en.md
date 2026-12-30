@@ -221,6 +221,8 @@ Interesting projects noted for later exploration, **not yet promoted to the main
 
 **[Kami](https://github.com/tw93/Kami)**: A skill providing layout rules and templates for AI agents to produce resumes, reports, slide decks, and other documents as PDF, PNG, and editable PowerPoint.
 
+**[Altworthy MCP](https://github.com/robertkeus/altworthy-mcp)**. A hosted MCP server for finding alternatives to services such as Gmail. Compare ownership, prices and licenses using dated sources. Lookups are free without an account.
+
 ## Archived
 
 [Archived tools and reasons](archive/README.md). Archived does not necessarily mean the upstream project is abandoned; it may simply be unsuitable for this curator's workflow.
